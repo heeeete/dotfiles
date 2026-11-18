@@ -69,3 +69,27 @@ for source_item in "$codex_source_dir"/*; do
 done
 
 printf 'Codex 전역 설정 연결이 완료됐어요.\n'
+
+# Claude Code도 같은 전역 규칙과 스킬을 쓰도록 ~/.claude에 연결한다.
+claude_dir=${CLAUDE_CONFIG_DIR:-"${HOME}/.claude"}
+backup_dir="${claude_dir}/backups/dotfiles-link-${backup_id}"
+link_item "${codex_source_dir}/AGENTS.md" "${claude_dir}/CLAUDE.md" "CLAUDE.md"
+
+# Codex 전용 스킬과 Claude가 따로 관리하는 스킬은 연결하지 않는다.
+claude_skip_skills=" hatch-pet framer framer-code-components "
+mkdir -p "${claude_dir}/skills"
+for skill_source in "${codex_source_dir}/skills"/*; do
+  if [ ! -f "${skill_source}/SKILL.md" ]; then
+    continue
+  fi
+
+  skill_name=$(basename "$skill_source")
+  case "$claude_skip_skills" in
+    *" ${skill_name} "*)
+      continue
+      ;;
+  esac
+  link_item "$skill_source" "${claude_dir}/skills/${skill_name}" "skills/${skill_name}"
+done
+
+printf 'Claude 전역 설정 연결이 완료됐어요.\n'

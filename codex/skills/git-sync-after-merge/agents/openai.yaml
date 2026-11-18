@@ -1,0 +1,4 @@
+interface:
+  display_name: "머지 후 Git 정리"
+  short_description: "머지된 변경만 정리하고 미커밋 작업을 보존하며 최신 기준 브랜치와 동기화"
+  default_prompt: "$git-sync-after-merge PR 머지 여부를 확인하고, 이미 반영된 로컬 변경만 정리한 뒤 남은 작업을 보존하면서 최신 기준 브랜치로 맞춰줘."

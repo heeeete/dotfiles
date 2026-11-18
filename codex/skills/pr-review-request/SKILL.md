@@ -1,6 +1,6 @@
 ---
 name: pr-review-request
-description: "현재 Pull Request의 목적과 실제 변경 내용을 바탕으로 한국어 리뷰 요청 메시지를 Markdown 원본으로 작성한다. 사용자가 `$pr-review-request`를 명시적으로 호출한 경우에만 사용하고, 리뷰 요청 메시지가 필요해 보인다는 이유만으로 자동 사용하지 않는다."
+description: "현재 Pull Request의 목적과 실제 변경 내용을 바탕으로 한국어 리뷰 요청 메시지를 Markdown 원본으로 작성한다. 사용자가 이 스킬을 명시적으로 호출한 경우(Codex `$pr-review-request`, Claude `/pr-review-request`)에만 사용하고, 리뷰 요청 메시지가 필요해 보인다는 이유만으로 자동 사용하지 않는다."
 ---
 
 # PR 리뷰 요청 메시지 작성

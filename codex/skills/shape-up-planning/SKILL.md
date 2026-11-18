@@ -1,6 +1,6 @@
 ---
 name: shape-up-planning
-description: 사용자가 명시적으로 "shape-up-planning", "$shape-up-planning", "Shape Up 기획 스킬", "이 스킬로 작성해줘"처럼 이 스킬 사용을 직접 요청했을 때만 사용한다. 일반적인 기획, 문서 작성, PRD 작성 요청에는 자동으로 사용하지 않는다.
+description: 사용자가 명시적으로 "shape-up-planning", "$shape-up-planning", "/shape-up-planning", "Shape Up 기획 스킬", "이 스킬로 작성해줘"처럼 이 스킬 사용을 직접 요청했을 때만 사용한다. 일반적인 기획, 문서 작성, PRD 작성 요청에는 자동으로 사용하지 않는다.
 ---
 
 # Shape Up 기획
